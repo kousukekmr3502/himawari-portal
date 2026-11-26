@@ -1,0 +1,8 @@
+# ローカル検証専用。本番のD1はCloudflareダッシュボードで接続します。
+name = "gymshift-local"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-10-09"
+[[d1_databases]]
+binding = "DB"
+database_name = "gymshift-local"
+database_id = "00000000-0000-0000-0000-000000000000"
